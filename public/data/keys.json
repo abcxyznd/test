@@ -1,0 +1,38 @@
+[
+  {
+    "id": "key_1764762438_5624",
+    "key": "7CWW-IQXN-OPE7-D3MP",
+    "createdAt": "2025-12-03T18:47:18.007784",
+    "expiresAt": "2026-01-02T18:47:18.007824",
+    "maxUses": null,
+    "currentUses": 30,
+    "active": true,
+    "createdBy": "telegram_bot",
+    "notes": "30 days, ∞ uses",
+    "lastUsedAt": "2026-01-01T17:14:14.039Z"
+  },
+  {
+    "id": "key_1764686257_2814",
+    "key": "78R3-P8HC-5WKJ-T5WY",
+    "createdAt": "2025-12-02T21:37:37.690715",
+    "expiresAt": "2026-05-31T21:37:37.690756",
+    "maxUses": null,
+    "currentUses": 3,
+    "active": true,
+    "createdBy": "telegram_bot",
+    "notes": "exmonster",
+    "lastUsedAt": "2025-12-04T08:47:24.050Z"
+  },
+  {
+    "id": "key_1763660593_3303",
+    "key": "XM0Z-VDOS-KHJI-GCX7",
+    "createdAt": "2025-11-21T00:43:13.570172",
+    "expiresAt": null,
+    "maxUses": null,
+    "currentUses": 78,
+    "active": true,
+    "createdBy": "telegram_bot",
+    "notes": "∞ days, ∞ uses",
+    "lastUsedAt": "2026-01-01T18:11:16.000Z"
+  }
+]
